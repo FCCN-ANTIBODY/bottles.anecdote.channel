@@ -1,7 +1,7 @@
 # Working in this repository
 
-**It is a stub.** Read `README.md`, then `OPEN.md`. The consumer that specified it first is
-`library.anecdote.channel`'s [`BOTTLES.md`](https://github.com/FCCN-ANTIBODY/library.anecdote.channel/blob/main/BOTTLES.md);
+**It is a stub.** Read `README.md`, then `notes/bottles.anecdote.channel/study/OPEN.md`. The consumer that specified it first is
+`library.anecdote.channel`'s [`BOTTLES.md`](https://github.com/DiscoveryWritten/notes/blob/library.anecdote.channel/library.anecdote.channel/study/BOTTLES.md);
 read that before designing anything, because it is a list of needs written by somebody who had to
 guess, and every guess is a place this repository under-specified.
 
@@ -21,10 +21,17 @@ guess, and every guess is a place this repository under-specified.
 6. **A bottle's authority is at minting time only.** It can place a control code; it cannot revoke
    one, learn who used it, or check anything online — the README's clean room forbids the network that
    would take. Any design with a revocation path, a callback, or a phone-home has assumed a channel
-   that does not exist. See `ONBOARDING.md`.
+   that does not exist. See `notes/bottles.anecdote.channel/study/ONBOARDING.md`.
 
 ## Conventions
 
 Branch from an up-to-date `origin/main`, never commit to `main`, open a PR. Keep a `.pr` file at the
 repo root holding what the PR would say — and **empty it in the same act that opens the PR**,
 because it is a slot and not an archive.
+
+## Notes, at `notes/`
+
+Design notes, research, plans and experiments go in `notes/`, not in this repo. It is the private
+[DiscoveryWritten/notes](https://github.com/DiscoveryWritten/notes) on its `bottles.anecdote.channel` branch; follow its
+`CONVENTIONS.md`. Fill it with `git submodule update --init --checkout notes`, then switch to a branch before
+you write. `update = none` keeps CI, and anyone who mounts this repo, from trying to fetch it.
