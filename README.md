@@ -145,7 +145,7 @@ outside is the counter-argument.
 
 | consumer | wants | filed |
 |---|---|---|
-| `library.anecdote.channel` | small stored rendering, a player with no build step, stuffing, **cold sterile checkout** | [`BOTTLES.md`](https://github.com/FCCN-ANTIBODY/library.anecdote.channel/blob/main/BOTTLES.md) |
+| `library.anecdote.channel` | small stored rendering, a player with no build step, stuffing, **cold sterile checkout** | [`BOTTLES.md`](https://github.com/FCCN-ANTIBODY/library.anecdote.channel/blob/91a80eb913cb2b300dad9becf9843be97b0c7593/BOTTLES.md) |
 | `DiscoveryWritten/proofing` | a way for a capture to leave the machine it was made on | the projector petition |
 | `station-node` | somewhere for 84 references and zero bytes to become bytes | its library |
 
@@ -171,9 +171,9 @@ holding an artifact is in no constituency by definition.
 
 The constraint that shapes all of it: **a bottle exercises authority at minting time and never at
 runtime.** It can place a control code; it cannot revoke one, cannot know who used it, and cannot be
-online to check. See [`ONBOARDING.md`](ONBOARDING.md), where the seam is still open.
+online to check. See [`ONBOARDING.md`](https://github.com/FCCN-ANTIBODY/bottles.anecdote.channel/blob/8362685672441ec709ff4bae47c0d7cfe387f336/ONBOARDING.md), where the seam is still open.
 
 ## Open
 
-See [`OPEN.md`](OPEN.md). The largest is **who owns the player.** Newest is the onboarding boundary,
+See [`OPEN.md`](https://github.com/FCCN-ANTIBODY/bottles.anecdote.channel/blob/8362685672441ec709ff4bae47c0d7cfe387f336/OPEN.md). The largest is **who owns the player.** Newest is the onboarding boundary,
 and the one most likely to be decided by accident is **the vanity QR's cost in fountain length.**
